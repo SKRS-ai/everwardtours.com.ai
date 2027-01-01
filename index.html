@@ -1,207 +1,337 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vexilla | Global Mobility & Logistics</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-white: #ffffff;
-            --vex-yellow: #FFD700; /* Safety Yellow */
-            --vex-black: #1a1a1a;
-            --soft-gray: #f8f9fa;
-            --border: #e9ecef;
-            --text-main: #212529;
-            --text-muted: #6c757d;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background: var(--bg-white); color: var(--text-main); font-family: 'Inter', sans-serif; overflow-x: hidden; }
-
-        /* PROFESSIONAL HEADER */
-        nav {
-            position: fixed; top: 0; width: 100%; padding: 15px 60px;
-            display: flex; justify-content: space-between; align-items: center;
-            z-index: 1000; background: rgba(255, 255, 255, 0.95);
-            border-bottom: 1px solid var(--border); backdrop-filter: blur(10px);
-        }
-        .logo-group { display: flex; align-items: center; gap: 15px; text-decoration: none; }
-        .logo-group img { width: 50px; }
-        .logo-group span { font-weight: 900; letter-spacing: 2px; color: var(--vex-black); font-size: 1.1rem; }
-
-        .nav-links a { text-decoration: none; color: var(--text-muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; margin-left: 35px; transition: 0.2s; }
-        .nav-links a:hover { color: var(--vex-black); border-bottom: 2px solid var(--vex-yellow); }
-
-        /* HERO & SEARCH TERMINAL */
-        .hero { min-height: 85vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 120px 20px 60px; background: var(--soft-gray); }
-        
-        .hero-title { text-align: center; margin-bottom: 40px; }
-        .hero-title h1 { font-size: 3.5rem; font-weight: 900; letter-spacing: -2px; color: var(--vex-black); }
-        .hero-title p { color: var(--text-muted); font-size: 0.9rem; letter-spacing: 3px; text-transform: uppercase; margin-top: 10px; }
-
-        /* THE SEARCH COMMAND BOX */
-        .search-terminal {
-            background: #fff; width: 100%; max-width: 1000px;
-            border-radius: 12px; border: 1px solid var(--border);
-            box-shadow: 0 15px 45px rgba(0,0,0,0.08); overflow: hidden;
-        }
-
-        .search-tabs { display: flex; background: var(--vex-black); }
-        .tab { 
-            flex: 1; text-align: center; padding: 18px; color: #888; 
-            font-size: 0.7rem; font-weight: 800; letter-spacing: 2px; cursor: pointer; transition: 0.3s;
-        }
-        .tab.active { background: var(--vex-yellow); color: var(--vex-black); }
-
-        .search-body { padding: 40px; }
-        .input-row { display: flex; gap: 15px; margin-bottom: 25px; }
-        
-        .main-input {
-            flex: 3; padding: 20px 25px; border: 2px solid var(--border);
-            border-radius: 8px; font-size: 1.1rem; outline: none; transition: 0.2s;
-        }
-        .main-input:focus { border-color: var(--vex-yellow); }
-
-        .search-btn {
-            flex: 1; background: var(--vex-black); color: var(--vex-yellow);
-            border: none; border-radius: 8px; font-weight: 900; letter-spacing: 2px;
-            cursor: pointer; transition: 0.3s; text-transform: uppercase;
-        }
-        .search-btn:hover { background: #000; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
-
-        /* LOGISTICS OPTIONS GRID */
-        .options-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
-        .opt-item { 
-            padding: 15px; border: 1px solid var(--border); border-radius: 8px;
-            cursor: pointer; transition: 0.2s; background: var(--soft-gray);
-        }
-        .opt-item:hover { border-color: var(--vex-yellow); background: #fff; }
-        .opt-item span { font-size: 0.6rem; font-weight: 800; color: var(--text-muted); display: block; margin-bottom: 5px; }
-        .opt-item p { font-size: 0.85rem; font-weight: 700; color: var(--vex-black); }
-
-        /* LOGISTICS PARTNER SECTION */
-        .partners { padding: 80px 60px; background: #fff; text-align: center; }
-        .partners h2 { font-size: 0.7rem; letter-spacing: 4px; color: #ccc; margin-bottom: 40px; }
-        .partner-flex { display: flex; justify-content: center; gap: 60px; opacity: 0.4; filter: grayscale(1); }
-
-        /* FOOTER */
-        footer { background: var(--vex-black); color: #fff; padding: 80px 60px; }
-        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
-        .footer-col h4 { font-size: 0.75rem; color: var(--vex-yellow); letter-spacing: 2px; margin-bottom: 25px; }
-        .footer-col a { display: block; color: #888; text-decoration: none; font-size: 0.85rem; margin-bottom: 12px; transition: 0.2s; }
-        .footer-col a:hover { color: #fff; }
-
-        @media (max-width: 768px) {
-            nav { padding: 15px 20px; }
-            .hero-title h1 { font-size: 2.2rem; }
-            .input-row { flex-direction: column; }
-            .options-grid { grid-template-columns: 1fr 1fr; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EverWard Tours — Travel Well. Travel Protected.</title>
+<meta name="description" content="Curated travel marketplace and concierge: stays, flights, cars, tours, cruises, events, eSIMs and travel insurance — hand-built around a protected budget, verified partners and 24/7 human support.">
+<link rel="canonical" href="https://everwardtours.com/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EverWard Tours">
+<meta property="og:title" content="EverWard Tours — Travel Well. Travel Protected.">
+<meta property="og:description" content="Curated travel marketplace and concierge: stays, flights, cars, tours, cruises, events, eSIMs and travel insurance — hand-built around a protected budget, verified partners and 24/7 human support.">
+<meta property="og:url" content="https://everwardtours.com/index.html">
+<meta property="og:image" content="https://everwardtours.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EverWard Tours — Travel Well. Travel Protected.">
+<meta name="twitter:description" content="Curated travel marketplace and concierge: stays, flights, cars, tours, cruises, events, eSIMs and travel insurance — hand-built around a protected budget, verified partners and 24/7 human support.">
+<meta name="twitter:image" content="https://everwardtours.com/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "EverWard Tours",
+    "url": "https://everwardtours.com/",
+    "logo": "https://everwardtours.com/assets/logo-mark-512.png",
+    "slogan": "Travel Well. Travel Protected.",
+    "description": "Curated travel marketplace and concierge: stays, flights, cars, tours, cruises, events, eSIMs and travel protection, hand-built around a protected budget and verified partners."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "EverWard Tours",
+    "url": "https://everwardtours.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://everwardtours.com/results.html?dest={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+]
+</script>
 </head>
 <body>
-
-    <nav>
-        <a href="#" class="logo-group">
-            <img src="SKRMG.png" alt="SKRMG">
-            <span>VEXILLA</span>
-        </a>
-        <div class="nav-links">
-            <a href="#">SOLUTIONS</a>
-            <a href="#">FLEET</a>
-            <a href="#">TRACKING</a>
-            <a href="#">INVEST</a>
+<div class="topbar">Travel Well. Travel Protected.</div>
+<header class="site-header">
+  <div class="header-in">
+    <a class="brand" href="index.html" aria-label="EverWard Tours — home">
+      <img src="assets/logo-mark.svg" alt="EverWard Tours emblem — a gold crown above a shield with a compass star">
+      <span><span class="brand-name">EVERWARD</span><div class="brand-sub">TOURS</div></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav" aria-label="Main navigation"><ul><li><a href="results.html">Stays</a></li><li><a href="sectors.html">Sectors</a></li><li><a href="discover.html">Discover</a></li><li><a href="concierge.html">Concierge</a></li><li><a href="aviation.html">Aviation</a></li><li><a href="partners.html">Partners</a></li><li><a href="about.html">About</a></li></ul></nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="login.html" data-signin-link>Sign In</a>
+      <a class="btn btn-gold btn-sm" href="register.html">Join Circle</a>
+    </div>
+  </div>
+  <div class="service-strip"><div class="wrap"><a href="results.html?type=stays">Stays</a><a href="results.html?type=flights">Flights</a><a href="results.html?type=cars">Cars</a><a href="results.html?type=tours">Tours</a><a href="results.html?type=cruises">Cruises</a><a href="results.html?type=events">Events</a><a href="results.html?type=esims">eSIMs</a><a href="results.html?type=insurance">Travel Insurance</a></div></div>
+</header>
+<main>
+  <section class="hero" style="background-image:url('https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=2000&auto=format&fit=crop')">
+    <div class="wrap">
+      <p class="eyebrow">EverWard Tours — Curated Travel, Protected</p>
+      <h1>Travel Well. <em>Travel Protected.</em></h1>
+      <p class="lede">Explore a world of curated journeys, stay connected, and let us handle the details. Every trip is hand-built around a protected budget, verified partners, and human support that stays with you from first click to final boarding.</p>
+      <form class="search-panel" id="ew-search" aria-label="Search EverWard travel">
+      <div class="search-tabs" role="tablist"><button type="button" data-type="stays" class="active">Stays</button><button type="button" data-type="flights" class="">Flights</button><button type="button" data-type="cars" class="">Cars</button><button type="button" data-type="tours" class="">Tours</button><button type="button" data-type="cruises" class="">Cruises</button><button type="button" data-type="events" class="">Events</button><button type="button" data-type="esims" class="">eSIMs</button><button type="button" data-type="insurance" class="">Insurance</button></div>
+      <div class="search-body">
+        <div class="search-grid">
+          <div class="field"><label for="f-dest" data-dest-label>Destination</label>
+            <input id="f-dest" name="dest" type="text" placeholder="Paris, Maldives, Tokyo…" autocomplete="off"></div>
+          <div class="field"><label for="f-from">From (flights)</label>
+            <input id="f-from" name="from" type="text" placeholder="PHL" maxlength="12" autocomplete="off"></div>
+          <div class="field"><label for="f-in">Check-in / Depart</label>
+            <input id="f-in" name="in" type="date"></div>
+          <div class="field"><label for="f-out">Check-out / Return</label>
+            <input id="f-out" name="out" type="date"></div>
+          <div class="field"><label for="f-guests">Guests</label>
+            <select id="f-guests" name="guests">
+              <option value="1">1 guest</option><option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option><option value="4">4 guests</option>
+              <option value="5">5 guests</option><option value="6">6+ guests</option>
+            </select></div>
+          <button class="btn btn-gold" type="submit">Search</button>
         </div>
-    </nav>
+        <p class="search-note">EverWard curates and protects your trip; bookings are completed with our verified partners at the same price you'd pay direct — often better, with the concierge attached.</p>
+      </div>
+    </form>
+      <div class="trust-row">
+        <span><b>Verified partners</b> on every booking</span>
+        <span><b>24/7 human concierge</b> while you travel</span>
+        <span><b>Protected budgets</b> — no surprise totals</span>
+      </div>
+    </div>
+  </section>
 
-    <main class="hero">
-        <div class="hero-title">
-            <p>Global Motion Orchestrated</p>
-            <h1>Move with Precision.</h1>
+  <section>
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Popular Destinations</p>
+      <h2>Where EverWard travellers are going</h2></div>
+      <div class="grid grid-3"><article class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=900&auto=format&fit=crop" alt="The Eiffel Tower above Paris rooftops at golden hour" loading="lazy">
+      <div class="card-body">
+        <h3>Paris</h3>
+        <p class="meta">France · EverWard Curated Score <b>9.6</b></p>
+        <p>Grand boulevards, museum mornings and café evenings — the EverWard desk's most-booked city, curated arrondissement by arrondissement.</p>
+        <div class="card-foot">
+          <span class="price-note"><b>1,240+</b> curated stays</span>
+          <a class="btn btn-forest btn-sm" href="destination-paris.html">Explore</a>
         </div>
-
-        <div class="search-terminal">
-            <div class="search-tabs">
-                <div class="tab active">WORLD TOUR</div>
-                <div class="tab">EXECUTIVE JET</div>
-                <div class="tab">CARGO LOGISTICS</div>
-                <div class="tab">SHADOW LUGGAGE</div>
-            </div>
-
-            <div class="search-body">
-                <div class="input-row">
-                    <input type="text" class="main-input" placeholder="Search flights, tracking IDs, or destinations...">
-                    <button class="search-btn">Compute</button>
-                </div>
-
-                <div class="options-grid">
-                    <div class="opt-item">
-                        <span>TRANSPORT</span>
-                        <p>Multi-Modal</p>
-                    </div>
-                    <div class="opt-item">
-                        <span>LUGGAGE</span>
-                        <p>Hands-Free</p>
-                    </div>
-                    <div class="opt-item">
-                        <span>PACKING</span>
-                        <p>AI Generated</p>
-                    </div>
-                    <div class="opt-item">
-                        <span>REAL-TIME</span>
-                        <p>Flight Pulse</p>
-                    </div>
-                </div>
-            </div>
+      </div>
+    </article><article class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=900&auto=format&fit=crop" alt="Overwater villas above a turquoise Maldivian lagoon" loading="lazy">
+      <div class="card-body">
+        <h3>Maldives</h3>
+        <p class="meta">Indian Ocean · EverWard Curated Score <b>9.8</b></p>
+        <p>Overwater villas, house reefs and seaplane arrivals — protected end-to-end, including the transfers most travellers forget to plan.</p>
+        <div class="card-foot">
+          <span class="price-note"><b>180+</b> curated stays</span>
+          <a class="btn btn-forest btn-sm" href="destination-maldives.html">Explore</a>
         </div>
-    </main>
-
-    <section class="partners">
-        <h2>TRUSTED LOGISTICS PARTNERS</h2>
-        <div class="partner-flex">
-            <span style="font-weight: 900; font-size: 1.2rem;">AMTRAK</span>
-            <span style="font-weight: 900; font-size: 1.2rem;">DELTA</span>
-            <span style="font-weight: 900; font-size: 1.2rem;">FEDEX</span>
-            <span style="font-weight: 900; font-size: 1.2rem;">NETJETS</span>
+      </div>
+    </article><article class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=80&w=900&auto=format&fit=crop" alt="Tokyo Tower and the Tokyo skyline at dusk" loading="lazy">
+      <div class="card-body">
+        <h3>Tokyo</h3>
+        <p class="meta">Japan · EverWard Curated Score <b>9.7</b></p>
+        <p>Neon districts, silent shrines and the world's best-run rail — with a concierge who plans around rush hour, not through it.</p>
+        <div class="card-foot">
+          <span class="price-note"><b>2,050+</b> curated stays</span>
+          <a class="btn btn-forest btn-sm" href="destination-tokyo.html">Explore</a>
         </div>
-    </section>
+      </div>
+    </article></div>
+    </div>
+  </section>
 
-    <footer>
-        <div class="footer-grid">
-            <div class="footer-col">
-                <h4>VEXILLA-VOYAGE</h4>
-                <a href="#">Itinerary Planner</a>
-                <a href="#">Booking Affiliate</a>
-                <a href="#">Travel Concierge</a>
-                <a href="#">Global Citizen Pass</a>
-            </div>
-            <div class="footer-col">
-                <h4>VEXILLA-KINETIC</h4>
-                <a href="#">Jet Chartering</a>
-                <a href="#">Fleet Management</a>
-                <a href="#">Rental Ecosystem</a>
-                <a href="#">Motion Telemetry</a>
-            </div>
-            <div class="footer-col">
-                <h4>LOGISTICS</h4>
-                <a href="#">Shadow Luggage</a>
-                <a href="#">Cargo Intelligence</a>
-                <a href="#">Supply Chain AI</a>
-                <a href="#">Freight Services</a>
-            </div>
-            <div class="footer-col">
-                <h4>CORPORATE</h4>
-                <a href="#">Solomon Kin Records</a>
-                <a href="#">Seed Round 2026</a>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-            </div>
+  <section style="background:#efe7d3">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Featured Stays &amp; Journeys</p>
+      <h2>This season at the desk</h2>
+      <p class="lede">Hand-checked stays and journeys the concierge team is booking right now.</p></div>
+      <div class="grid grid-3"><article class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?q=80&w=900&auto=format&fit=crop" alt="Whitewashed cave houses and blue domes above the Santorini caldera" loading="lazy">
+      <div class="card-body">
+        <h3>Santorini</h3>
+        <p class="meta">Greece · EverWard Curated Score <b>9.7</b></p>
+        <p>Caldera-edge cave suites, volcanic beaches and sunset catamarans — the Aegean at its most theatrical.</p>
+        <div class="card-foot">
+          <span class="price-note"><b>640+</b> curated stays</span>
+          <a class="btn btn-forest btn-sm" href="destination-santorini.html">Explore</a>
         </div>
-        <div style="margin-top: 60px; padding-top: 40px; border-top: 1px solid #222; text-align: center; color: #444; font-size: 0.7rem; letter-spacing: 2px;">
-            &copy; 2026 SOLOMON KIN RECORDS, LLC MEDIA GROUP | VEXILLA REG. DBA
+      </div>
+    </article><article class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=900&auto=format&fit=crop" alt="A vermilion pagoda among Kyoto maple trees" loading="lazy">
+      <div class="card-body">
+        <h3>Kyoto</h3>
+        <p class="meta">Japan · EverWard Curated Score <b>9.6</b></p>
+        <p>Temple gardens, tea houses and bamboo groves — Japan's old capital, paced the way it asks to be paced: slowly.</p>
+        <div class="card-foot">
+          <span class="price-note"><b>890+</b> curated stays</span>
+          <a class="btn btn-forest btn-sm" href="destination-kyoto.html">Explore</a>
         </div>
-    </footer>
+      </div>
+    </article><article class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=900&auto=format&fit=crop" alt="A Balinese temple gate framing Mount Agung at sunrise" loading="lazy">
+      <div class="card-body">
+        <h3>Bali</h3>
+        <p class="meta">Indonesia · EverWard Curated Score <b>9.5</b></p>
+        <p>Jungle villas in Ubud, surf beaches in Uluwatu and temple mornings — the island balanced between energy and stillness.</p>
+        <div class="card-foot">
+          <span class="price-note"><b>1,480+</b> curated stays</span>
+          <a class="btn btn-forest btn-sm" href="destination-bali.html">Explore</a>
+        </div>
+      </div>
+    </article></div>
+    </div>
+  </section>
 
+  <section>
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Sectors</p><h2>Travel, by intention</h2></div>
+      <div class="grid grid-3"><article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=2000&auto=format&fit=crop" alt="A luxury resort pool at dusk" loading="lazy">
+        <div class="card-body"><span class="tag">The Crown Standard</span><h3>Luxury Escapes</h3><p>Grand hotels, private villas and suites with a view — luxury at EverWard means the details are handled before you know they exist: the transfer is waiting, the table is booked, the room is the one in the photograph.</p>
+        <div class="card-foot"><a class="btn btn-forest btn-sm" href="sector-luxury.html">Explore the sector</a></div>
+        </div></article><article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=1600&auto=format&fit=crop" alt="A family walking together along a bright beach" loading="lazy">
+        <div class="card-body"><span class="tag">Every Generation</span><h3>Family Getaways</h3><p>Trips that work for the smallest traveller and the oldest alike: interconnecting rooms confirmed in writing, kid-paced days, and support that answers at 2 a.m. when a fever does.</p>
+        <div class="card-foot"><a class="btn btn-forest btn-sm" href="sector-family.html">Explore the sector</a></div>
+        </div></article><article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=1600&auto=format&fit=crop" alt="Hikers crossing a mountain trail with packs" loading="lazy">
+        <div class="card-body"><span class="tag">Earn the View</span><h3>Adventure Tours</h3><p>Treks, safaris, glaciers and volcanoes — with vetted local operators, proper kit lists, and altitude and weather sequenced by people who have walked the route.</p>
+        <div class="card-foot"><a class="btn btn-forest btn-sm" href="sector-adventure.html">Explore the sector</a></div>
+        </div></article></div>
+      <p style="margin-top:26px"><a class="btn btn-forest" href="sectors.html">All six sectors</a></p>
+    </div>
+  </section>
+
+  <section class="band-forest">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Why EverWard</p>
+      <h2>The ward is the promise</h2>
+      <p class="lede">"Ward" means to guard. It is in the name because it is the job: guarding your budget, your time and your people, on every mile of the trip.</p></div>
+      <div class="grid grid-3">
+        <div><h3>Protected budgets</h3><p>Totals are built before you book — taxes, transfers and the costs other sites reveal at the last step are surfaced up front, and the desk flags any partner price that moves.</p></div>
+        <div><h3>Verified partners only</h3><p>Every stay, operator and driver EverWard routes you to is a verified partner with a real support channel — never an anonymous listing.</p></div>
+        <div><h3>Humans, 24/7</h3><p>Missed connection, closed border, sick child — the concierge desk answers around the clock and stays on the problem until you are moving again.</p></div>
+      </div>
+      <div class="stat-row" style="margin-top:44px">
+        <div class="stat"><b>8</b><span>Travel services, one desk</span></div>
+        <div class="stat"><b>24/7</b><span>Concierge coverage</span></div>
+        <div class="stat"><b>100+</b><span>Partner programmes connected</span></div>
+        <div class="stat"><b>1</b><span>Point of contact — EverWard</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Activities Travellers Love</p>
+      <h2>Book the day, not just the bed</h2></div>
+      <div class="grid grid-3"><article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=1600&auto=format&fit=crop" alt="Seine Evening Cruise with Dinner — Paris experience" loading="lazy">
+        <div class="card-body"><h3>Seine Evening Cruise with Dinner</h3>
+        <p class="meta">Departs Pont de l'Alma · EverWard Curated Score <b>9.3</b></p>
+        <p>The city's monuments lit from the water — the EverWard desk's most re-booked Paris evening.</p>
+        <div class="card-foot"><span class="price-note">Live prices at partner</span>
+        <a class="btn btn-forest btn-sm" data-partner="tours" data-dest="Paris" href="https://www.viator.com/">Check availability</a></div>
+        </div></article><article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600&auto=format&fit=crop" alt="Skip-the-Line Louvre Masterpieces Tour — Paris experience" loading="lazy">
+        <div class="card-body"><h3>Skip-the-Line Louvre Masterpieces Tour</h3>
+        <p class="meta">Louvre, 1st arrondissement · EverWard Curated Score <b>9.5</b></p>
+        <p>Mona Lisa, Winged Victory and the Italian masters in three focused hours — not a seven-hour march.</p>
+        <div class="card-foot"><span class="price-note">Live prices at partner</span>
+        <a class="btn btn-forest btn-sm" data-partner="tours" data-dest="Paris" href="https://www.viator.com/">Check availability</a></div>
+        </div></article><article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop" alt="Montmartre Food &amp;amp; Wine Walk — Paris experience" loading="lazy">
+        <div class="card-body"><h3>Montmartre Food &amp; Wine Walk</h3>
+        <p class="meta">Montmartre, 18th · EverWard Curated Score <b>9.4</b></p>
+        <p>Boulangerie, fromagerie, pâtisserie and a cellar pour — Montmartre eaten properly, hill and all.</p>
+        <div class="card-foot"><span class="price-note">Live prices at partner</span>
+        <a class="btn btn-forest btn-sm" data-partner="tours" data-dest="Paris" href="https://www.viator.com/">Check availability</a></div>
+        </div></article></div>
+    </div>
+  </section>
+
+  <section class="band-deep">
+    <div class="wrap" style="display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:center" >
+      <div>
+        <p class="eyebrow">From Our Family</p>
+        <h2>Great journeys run on great coffee</h2>
+        <p class="lede">Our sister brand <b>Global Citizen Joe</b> roasts the coffee the EverWard desk travels with — small-batch, story-driven, and shipped before you fly. Plan the trip here; pack the coffee from there.</p>
+        <p><a class="btn btn-gold" href="https://gcjcoffee.com/">Visit Global Citizen Joe</a></p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop" alt="A beautifully plated dinner — the kind of table the EverWard concierge books" style="border-radius:14px" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head center"><p class="eyebrow">EverWard Circle</p>
+      <h2>Join the Circle</h2>
+      <p class="lede">Member fares through our partners, EverWard Rewards points on every booking, and first word of new journeys. Join free — the newsletter is the front door.</p></div>
+      <form class="form-card" data-newsletter style="max-width:560px;margin:0 auto">
+        <div class="form-msg" role="status" aria-live="polite"></div>
+        <div class="field"><label for="nl-email">Email address</label>
+          <input id="nl-email" type="email" required placeholder="you@example.com"></div>
+        <button class="btn btn-gold" type="submit" style="width:100%">Join the Circle list</button>
+        <p class="price-note" style="margin-top:12px;text-align:center">One thoughtful email a week. No noise, no selling your data — see our <a href="privacy.html">privacy policy</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-light.svg" alt="EverWard Tours logo">
+        <p>Explore a world of curated journeys, stay connected, and let us handle the details. Every trip is hand-built around a protected budget, verified partners, and human support that stays with you from first click to final boarding.</p>
+      </div>
+      <div>
+        <h4>Book</h4>
+        <ul>
+          <li><a href="results.html?type=stays">Stays</a></li>
+          <li><a href="results.html?type=flights">Flights</a></li>
+          <li><a href="results.html?type=cars">Cars</a></li>
+          <li><a href="results.html?type=tours">Tours &amp; Activities</a></li>
+          <li><a href="results.html?type=cruises">Cruises</a></li>
+          <li><a href="results.html?type=esims">eSIMs</a></li>
+          <li><a href="results.html?type=insurance">Travel Insurance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>EverWard</h4>
+        <ul>
+          <li><a href="sectors.html">Sectors</a></li>
+          <li><a href="discover.html">Discover</a></li>
+          <li><a href="guide.html">Destination Guides</a></li>
+          <li><a href="circle.html">EverWard Circle</a></li>
+          <li><a href="concierge.html">Concierge — 24/7</a></li>
+          <li><a href="aviation.html">Private Aviation</a></li>
+          <li><a href="fleet.html">Ground Fleet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="partners.html">Become a Partner</a></li>
+          <li><a href="extranet.html">Partner Extranet</a></li>
+          <li><a href="media.html">Media &amp; Press</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="glossary.html">Travel Glossary</a></li>
+          <li><a href="legal.html">Legal</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="sknb"><p class="sknb-title">The Solomon Kin Family of Brands</p><p class="sknb-sub">EverWard Tours is part of a family of companies — visit our sister brands.</p><div class="sknb-row"><a class="sknb-tile" href="https://www.solomonkinllc.com/" aria-label="Solomon Kin LLC"><span class="sknb-chip"><img src="https://www.solomonkinllc.com/assets/solomon-kin-seal.png" alt="Solomon Kin LLC logo" loading="lazy"></span><span class="sknb-name">Solomon Kin LLC</span></a><a class="sknb-tile" href="https://www.solomonkinrecords.com/" aria-label="Solomon Kin Records"><span class="sknb-chip"><span class="sknb-word" style="color:#14213d">Solomon Kin Records</span></span><span class="sknb-name">Solomon Kin Records</span></a><a class="sknb-tile" href="https://solomonkinconstruction.com/" aria-label="Solomon Kin Construction"><span class="sknb-chip"><img src="https://solomonkinconstruction.com/favicon.svg" alt="Solomon Kin Construction logo" loading="lazy"></span><span class="sknb-name">Solomon Kin Construction</span></a><a class="sknb-tile" href="https://harborlinkpartners.com/" aria-label="HarborLink Partners"><span class="sknb-chip"><img src="https://harborlinkpartners.com/HarborLinkPartners1.png" alt="HarborLink Partners logo" loading="lazy"></span><span class="sknb-name">HarborLink Partners</span></a><a class="sknb-tile" href="https://realaiid.com/" aria-label="REALAiiD"><span class="sknb-chip"><img src="https://realaiid.com/RealAiIDlogo.png" alt="REALAiiD logo" loading="lazy"></span><span class="sknb-name">REALAiiD</span></a><a class="sknb-tile" href="https://realaimachines.com/" aria-label="REALAi Machines"><span class="sknb-chip"><img src="https://realaimachines.com/AIM.png" alt="REALAi Machines logo" loading="lazy"></span><span class="sknb-name">REALAi Machines</span></a><a class="sknb-tile" href="https://realaiterravc.com/" aria-label="REALAi Terra"><span class="sknb-chip"><img src="https://realaiterravc.com/terra-mark.svg" alt="REALAi Terra logo" loading="lazy"></span><span class="sknb-name">REALAi Terra</span></a><a class="sknb-tile" href="https://aiipvb.com/" aria-label="AI-IPVB"><span class="sknb-chip"><img src="https://aiipvb.com/favicon.svg" alt="AI-IPVB logo" loading="lazy"></span><span class="sknb-name">AI-IPVB</span></a><a class="sknb-tile" href="http://castaistars.com/" aria-label="Cast AI Stars"><span class="sknb-chip"><img src="http://castaistars.com/castaistars.png" alt="Cast AI Stars logo" loading="lazy"></span><span class="sknb-name">Cast AI Stars</span></a><a class="sknb-tile" href="https://kinrealmpictures.com/" aria-label="KinRealm Pictures"><span class="sknb-chip"><img src="https://kinrealmpictures.com/assets/kinrealm-logo.svg" alt="KinRealm Pictures logo" loading="lazy"></span><span class="sknb-name">KinRealm Pictures</span></a><a class="sknb-tile" href="https://kinyellow.com/" aria-label="Kin Yellow"><span class="sknb-chip"><img src="https://kinyellow.com/favicon.svg" alt="Kin Yellow logo" loading="lazy"></span><span class="sknb-name">Kin Yellow</span></a><a class="sknb-tile" href="https://gcjcoffee.com/" aria-label="Global Citizen Joe"><span class="sknb-chip"><span class="sknb-word" style="color:#3e2723">Global Citizen Joe</span></span><span class="sknb-name">Global Citizen Joe</span></a><a class="sknb-tile" href="https://tbblusa.org/" aria-label="Thin Black &amp; Brown Lines USA"><span class="sknb-chip"><img src="https://tbblusa.org/tbblusalogo.png" alt="Thin Black &amp; Brown Lines USA logo" loading="lazy"></span><span class="sknb-name">Thin Black &amp; Brown Lines USA</span></a></div></div>
+  <div class="wrap footer-legal">
+    <p>© <span data-year>2027</span> EverWard Tours. Travel Well. Travel Protected.™ &nbsp;·&nbsp;
+    <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a></p>
+    <p>EverWard Tours is a travel curation and concierge platform. Bookings are completed with our verified travel partners (including Booking.com, Expedia, Viator and GetYourGuide) under those partners' terms; EverWard may earn a commission on partner bookings at no additional cost to you. Photography: Unsplash. EverWard Tours is listed in the Kin Yellow directory.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>

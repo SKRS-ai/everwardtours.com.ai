@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="EverWard Tours">
+  <rect x="2" y="2" width="116" height="116" rx="24" fill="#0B3D2E"/>
+  <g transform="translate(16.5,10) scale(0.725)">
+    <g fill="#C6A664">
+      <circle cx="36" cy="10" r="2.8"/>
+      <circle cx="60" cy="3.5" r="3.2"/>
+      <circle cx="84" cy="10" r="2.8"/>
+      <path d="M36 30 L36 13 L48 22 L60 6 L72 22 L84 13 L84 30 Z"/>
+      <rect x="36" y="30" width="48" height="5" rx="1.5"/>
+    </g>
+    <path d="M60 128 C40 119 24 104 24 80 L24 46 L60 54 L96 46 L96 80 C96 104 80 119 60 128 Z" fill="#C6A664"/>
+    <path d="M60 64 L65.5 80.5 L82 86 L65.5 91.5 L60 108 L54.5 91.5 L38 86 L54.5 80.5 Z" fill="#0B3D2E"/>
+    <circle cx="60" cy="86" r="3.2" fill="#F6F1E7"/>
+  </g>
+</svg>

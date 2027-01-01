@@ -1,67 +1,412 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SECTOR RESULTS | Everward Global</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Results — EverWard Tours</title>
+<meta name="description" content="Curated stays, tours and partner booking results from the EverWard desk — live availability and pricing confirmed with verified travel partners.">
+<link rel="canonical" href="https://everwardtours.com/results.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EverWard Tours">
+<meta property="og:title" content="Search Results — EverWard Tours">
+<meta property="og:description" content="Curated stays, tours and partner booking results from the EverWard desk — live availability and pricing confirmed with verified travel partners.">
+<meta property="og:url" content="https://everwardtours.com/results.html">
+<meta property="og:image" content="https://everwardtours.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search Results — EverWard Tours">
+<meta name="twitter:description" content="Curated stays, tours and partner booking results from the EverWard desk — live availability and pricing confirmed with verified travel partners.">
+<meta name="twitter:image" content="https://everwardtours.com/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "EverWard curated results",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Le Marais Boutique Stay"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Saint-Germain Grand Hotel"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Montmartre Garden Hotel"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Eiffel View Residence"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Canal Loft Suites"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Op\u00e9ra Palace Hotel"
+    }
+  ]
+}
+</script>
 </head>
-<body class="stealth-theme">
-
-    <div class="intel-header-bar">
-        <div class="container flex-between">
-            <div class="hq-status">Sector: <span class="gold-text">SEDONA [AZ-01]</span></div>
-            <div class="quick-access">
-                <a href="index.html">New Search</a>
-                <a href="profile.html" class="vault-btn"><i class="fa-solid fa-vault"></i> MY VAULT</a>
-            </div>
-        </div>
+<body data-page="results">
+<div class="topbar">Travel Well. Travel Protected.</div>
+<header class="site-header">
+  <div class="header-in">
+    <a class="brand" href="index.html" aria-label="EverWard Tours — home">
+      <img src="assets/logo-mark.svg" alt="EverWard Tours emblem — a gold crown above a shield with a compass star">
+      <span><span class="brand-name">EVERWARD</span><div class="brand-sub">TOURS</div></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav" aria-label="Main navigation"><ul><li><a href="results.html" aria-current="page">Stays</a></li><li><a href="sectors.html">Sectors</a></li><li><a href="discover.html">Discover</a></li><li><a href="concierge.html">Concierge</a></li><li><a href="aviation.html">Aviation</a></li><li><a href="partners.html">Partners</a></li><li><a href="about.html">About</a></li></ul></nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="login.html" data-signin-link>Sign In</a>
+      <a class="btn btn-gold btn-sm" href="register.html">Join Circle</a>
     </div>
-
-    <main class="container results-container">
-        <header class="results-header">
-            <h1>Available <span class="gold-text">Assets</span></h1>
-            <p>Found 14 verified properties in the Sedona Sector.</p>
-        </header>
-
-        <div class="asset-result-card">
-            <div class="asset-image" style="background-image: url('https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=800');"></div>
-            <div class="asset-details">
-                <div class="asset-meta">
-                    <span class="tag">VERIFIED STAY</span>
-                    <h3>CASA ARIZONA GRAND VILLA</h3>
-                    <p><i class="fa-solid fa-location-dot"></i> Sedona Highlands</p>
-                </div>
-                <div class="asset-action">
-                    <div class="price-info">
-                        <label>Logistics Rate</label>
-                        <strong>$1,450<span>/night</span></strong>
-                    </div>
-                    <a href="asset.html" class="btn-view">VIEW BRIEFING</a>
-                </div>
-            </div>
+  </div>
+  <div class="service-strip"><div class="wrap"><a href="results.html?type=stays">Stays</a><a href="results.html?type=flights">Flights</a><a href="results.html?type=cars">Cars</a><a href="results.html?type=tours">Tours</a><a href="results.html?type=cruises">Cruises</a><a href="results.html?type=events">Events</a><a href="results.html?type=esims">eSIMs</a><a href="results.html?type=insurance">Travel Insurance</a></div></div>
+</header>
+<main>
+  <section class="hero hero-compact" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600&auto=format&fit=crop')">
+    <div class="wrap">
+      <p class="eyebrow">Search Results</p>
+      <h1 id="results-title">Stays in Paris</h1>
+      <p class="lede" id="results-sub">Curated by the EverWard desk — live availability and final pricing are confirmed with our booking partner.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="notice" style="margin-bottom:26px"><b>How EverWard booking works:</b> we curate, compare and protect; your booking is completed with the verified partner named on each button, at the partner's live price. Your EverWard concierge covers the trip either way. <a href="about.html">How we work</a>.</div>
+      <div class="results-layout">
+        <aside class="filters" aria-label="Filters">
+          <h3>Refine</h3>
+          <fieldset><legend>Stay style</legend>
+            <label><input type="checkbox" value="luxury"> Luxury</label>
+            <label><input type="checkbox" value="boutique"> Boutique</label>
+            <label><input type="checkbox" value="family"> Family-ready</label>
+            <label><input type="checkbox" value="spa"> Spa on site</label>
+            <label><input type="checkbox" value="pool"> Pool</label>
+            <label><input type="checkbox" value="value"> Smart value</label>
+          </fieldset>
+          <fieldset><legend>Good to know</legend>
+            <p class="price-note">Filters apply to the curated preview set below. For the full live inventory of any destination, continue to the booking partner — your filters and dates travel with the search where the partner supports them.</p>
+          </fieldset>
+          <div class="map-panel" style="margin-top:16px;background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600&auto=format&fit=crop')">
+            <div class="map-pin">📍 Map view opens with live partner results — centred on your destination, pins on every curated stay.</div>
+          </div>
+        </aside>
+        <div>
+          <div class="sortbar">
+            <b id="results-count">6 curated stays</b>
+            <span style="flex:1"></span>
+            <label for="sort-by">Sort</label>
+            <select id="sort-by">
+              <option value="score">EverWard score</option>
+              <option value="name">Name A–Z</option>
+              <option value="recommended">Recommended</option>
+            </select>
+          </div>
+          <div id="block-stays"><div id="results-list"><article class="result-card" data-tags="luxury boutique couples" data-score="9.4" data-name="le marais boutique stay">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop" alt="Le Marais Boutique Stay — Le Marais, 4th arrondissement" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Le Marais Boutique Stay</h3>
+          <span class="score"><span class="pill">9.4</span> EverWard score</span>
         </div>
-
-        <div class="asset-result-card">
-            <div class="asset-image" style="background-image: url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?q=80&w=800');"></div>
-            <div class="asset-details">
-                <div class="asset-meta">
-                    <span class="tag">AVIATION FLEET</span>
-                    <h3>PHENOM 300E [PRIVATE JET]</h3>
-                    <p><i class="fa-solid fa-plane"></i> PHL -> SEDONA</p>
-                </div>
-                <div class="asset-action">
-                    <div class="price-info">
-                        <label>Positioning Rate</label>
-                        <strong>$4,200<span>/hour</span></strong>
-                    </div>
-                    <a href="aviation.html" class="btn-view">VIEW HANGAR</a>
-                </div>
-            </div>
+        <p class="meta">Le Marais, 4th arrondissement</p>
+        <p>A Haussmann townhouse turned 28-room boutique hotel — quiet courtyard, strong coffee, and the Marais at the door.</p>
+        <div class="chips"><span class="chip">Rooftop terrace over the Marais</span><span class="chip">Breakfast included</span><span class="chip">Free cancellation</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our booking partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" href="asset.html">Details</a>
+            <a class="btn btn-gold btn-sm" data-partner-cta="stays" href="https://www.booking.com/">Book at Booking.com</a>
+          </span>
         </div>
-    </main>
-
+      </div>
+    </article><article class="result-card" data-tags="luxury spa couples" data-score="9.1" data-name="saint-germain grand hotel">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1600&auto=format&fit=crop" alt="Saint-Germain Grand Hotel — Saint-Germain-des-Prés, 6th" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Saint-Germain Grand Hotel</h3>
+          <span class="score"><span class="pill">9.1</span> EverWard score</span>
+        </div>
+        <p class="meta">Saint-Germain-des-Prés, 6th</p>
+        <p>Left Bank grandeur with a serious spa floor — the desk's pick for a first Paris stay done properly.</p>
+        <div class="chips"><span class="chip">Full spa &amp; hammam</span><span class="chip">River-view suites</span><span class="chip">Concierge favourite</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our booking partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" href="asset.html">Details</a>
+            <a class="btn btn-gold btn-sm" data-partner-cta="stays" href="https://www.booking.com/">Book at Booking.com</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="family boutique value" data-score="8.8" data-name="montmartre garden hotel">
+      <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1600&auto=format&fit=crop" alt="Montmartre Garden Hotel — Montmartre, 18th" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Montmartre Garden Hotel</h3>
+          <span class="score"><span class="pill">8.8</span> EverWard score</span>
+        </div>
+        <p class="meta">Montmartre, 18th</p>
+        <p>A garden hotel in the village-within-the-city — space for families, and Sacré-Cœur a short climb away.</p>
+        <div class="chips"><span class="chip">Garden pool</span><span class="chip">Family rooms to 5 guests</span><span class="chip">Village feel, Métro at the corner</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our booking partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" href="asset.html">Details</a>
+            <a class="btn btn-gold btn-sm" data-partner-cta="stays" href="https://www.booking.com/">Book at Booking.com</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="luxury view couples" data-score="9.6" data-name="eiffel view residence">
+      <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=2000&auto=format&fit=crop" alt="Eiffel View Residence — Champ de Mars, 7th" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Eiffel View Residence</h3>
+          <span class="score"><span class="pill">9.6</span> EverWard score</span>
+        </div>
+        <p class="meta">Champ de Mars, 7th</p>
+        <p>Residence-style suites where the Tower fills the window — serviced, private, and quietly spectacular.</p>
+        <div class="chips"><span class="chip">Tower-view balconies</span><span class="chip">Private chef on request</span><span class="chip">Airport transfer included</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our booking partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" href="asset.html">Details</a>
+            <a class="btn btn-gold btn-sm" data-partner-cta="stays" href="https://www.booking.com/">Book at Booking.com</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="family value boutique" data-score="8.7" data-name="canal loft suites">
+      <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=1600&auto=format&fit=crop" alt="Canal Loft Suites — Canal Saint-Martin, 10th" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Canal Loft Suites</h3>
+          <span class="score"><span class="pill">8.7</span> EverWard score</span>
+        </div>
+        <p class="meta">Canal Saint-Martin, 10th</p>
+        <p>Loft living by the canal — for travellers who cook a little, stay a while, and skip the lobby scene.</p>
+        <div class="chips"><span class="chip">Loft kitchens</span><span class="chip">Washer in every suite</span><span class="chip">Local, lived-in neighbourhood</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our booking partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" href="asset.html">Details</a>
+            <a class="btn btn-gold btn-sm" data-partner-cta="stays" href="https://www.booking.com/">Book at Booking.com</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="luxury spa pool" data-score="9.2" data-name="opera palace hotel">
+      <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=1600&auto=format&fit=crop" alt="Opéra Palace Hotel — Opéra, 9th" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Opéra Palace Hotel</h3>
+          <span class="score"><span class="pill">9.2</span> EverWard score</span>
+        </div>
+        <p class="meta">Opéra, 9th</p>
+        <p>Belle Époque scale near the Opéra — the classic Paris grand hotel, with the department stores as neighbours.</p>
+        <div class="chips"><span class="chip">Indoor pool &amp; spa</span><span class="chip">Grand café terrace</span><span class="chip">Galeries Lafayette next door</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our booking partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" href="asset.html">Details</a>
+            <a class="btn btn-gold btn-sm" data-partner-cta="stays" href="https://www.booking.com/">Book at Booking.com</a>
+          </span>
+        </div>
+      </div>
+    </article></div></div>
+          <div id="block-tours" hidden>
+            <h2 style="margin-bottom:16px">Tours &amp; activities</h2>
+            <article class="result-card" data-tags="couples evening" data-score="9.3" data-name="seine evening cruise">
+      <img src="https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=1600&auto=format&fit=crop" alt="Seine Evening Cruise with Dinner" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Seine Evening Cruise with Dinner</h3>
+          <span class="score"><span class="pill">9.3</span> EverWard score</span>
+        </div>
+        <p class="meta">Departs Pont de l'Alma</p>
+        <p>The city's monuments lit from the water — the EverWard desk's most re-booked Paris evening.</p>
+        <div class="chips"><span class="chip">3-course dinner aboard</span><span class="chip">Live commentary</span><span class="chip">Instant confirmation</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our activities partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-gold btn-sm" data-partner-cta="tours" href="https://www.viator.com/">Book at Viator</a>
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" data-partner-cta="toursAlt" href="https://www.getyourguide.com/">GetYourGuide</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="culture small-group" data-score="9.5" data-name="louvre masterpieces tour">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600&auto=format&fit=crop" alt="Skip-the-Line Louvre Masterpieces Tour" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Skip-the-Line Louvre Masterpieces Tour</h3>
+          <span class="score"><span class="pill">9.5</span> EverWard score</span>
+        </div>
+        <p class="meta">Louvre, 1st arrondissement</p>
+        <p>Mona Lisa, Winged Victory and the Italian masters in three focused hours — not a seven-hour march.</p>
+        <div class="chips"><span class="chip">Timed entry, no queue</span><span class="chip">Expert licensed guide</span><span class="chip">Max 12 guests</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our activities partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-gold btn-sm" data-partner-cta="tours" href="https://www.viator.com/">Book at Viator</a>
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" data-partner-cta="toursAlt" href="https://www.getyourguide.com/">GetYourGuide</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="food small-group" data-score="9.4" data-name="montmartre food wine walk">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop" alt="Montmartre Food &amp;amp; Wine Walk" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Montmartre Food &amp; Wine Walk</h3>
+          <span class="score"><span class="pill">9.4</span> EverWard score</span>
+        </div>
+        <p class="meta">Montmartre, 18th</p>
+        <p>Boulangerie, fromagerie, pâtisserie and a cellar pour — Montmartre eaten properly, hill and all.</p>
+        <div class="chips"><span class="chip">6 tasting stops</span><span class="chip">Local chef-guide</span><span class="chip">Wine cellar finale</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our activities partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-gold btn-sm" data-partner-cta="tours" href="https://www.viator.com/">Book at Viator</a>
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" data-partner-cta="toursAlt" href="https://www.getyourguide.com/">GetYourGuide</a>
+          </span>
+        </div>
+      </div>
+    </article><article class="result-card" data-tags="icon flexible" data-score="9.2" data-name="eiffel tower summit access">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1600&auto=format&fit=crop" alt="Eiffel Tower Summit Access" loading="lazy">
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h3>Eiffel Tower Summit Access</h3>
+          <span class="score"><span class="pill">9.2</span> EverWard score</span>
+        </div>
+        <p class="meta">Champ de Mars, 7th</p>
+        <p>Pre-booked summit access with a host to walk you through security — the view without the legendary queue.</p>
+        <div class="chips"><span class="chip">Summit floor included</span><span class="chip">Flexible entry window</span><span class="chip">Hosted check-in</span></div>
+        <div class="card-foot">
+          <span class="price-note">Live price &amp; availability at our activities partner</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-gold btn-sm" data-partner-cta="tours" href="https://www.viator.com/">Book at Viator</a>
+            <a class="btn btn-ghost btn-sm" style="border-color:var(--forest);color:var(--forest)" data-partner-cta="toursAlt" href="https://www.getyourguide.com/">GetYourGuide</a>
+          </span>
+        </div>
+      </div>
+    </article>
+          </div>
+          <div id="block-partner" hidden>
+            <div class="form-card">
+              <span class="tag">Partner Booking</span>
+              <h2 id="partner-title" style="margin-top:12px">Continue with our partner</h2>
+              <p id="partner-copy">This service is booked live with our verified partner — live inventory, live pricing, secure payment on the partner's own platform, with your EverWard concierge attached to the trip.</p>
+              <p style="display:flex;gap:10px;flex-wrap:wrap">
+                <a class="btn btn-gold" id="partner-go" href="results.html">Continue to partner</a>
+                <a class="btn btn-forest" href="concierge.html">Ask the concierge instead</a>
+              </p>
+              <p class="price-note">Prefer a human to arrange it? The 24/7 concierge desk books flights, cars, cruises, eSIMs and insurance for Circle members every day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  var q = new URLSearchParams(window.location.search);
+  var type = q.get("type") || "stays";
+  var stays = document.getElementById("block-stays");
+  var tours = document.getElementById("block-tours");
+  var partner = document.getElementById("block-partner");
+  var filters = document.querySelector(".filters");
+  var count = document.getElementById("results-count");
+  function show(el, on){ if (el) el.hidden = !on; }
+  if (type === "tours" || type === "events") {
+    show(stays, false); show(tours, true); show(partner, false);
+    if (count) count.textContent = "4 curated experiences";
+    if (filters) filters.style.display = "none";
+  } else if (type !== "stays") {
+    show(stays, false); show(tours, false); show(partner, true);
+    if (filters) filters.style.display = "none";
+    if (count) count.textContent = "Partner booking";
+    var names = {flights: "Flights", cars: "Car rentals", cruises: "Cruises", esims: "Travel eSIMs", insurance: "Travel insurance"};
+    var title = document.getElementById("partner-title");
+    if (title) title.textContent = (names[type] || "Partner booking") + " — continue with our partner";
+    var go = document.getElementById("partner-go");
+    var dest = q.get("dest") || "";
+    if (go && window.EW_BUILD) {
+      var builders = {flights: "flights", cars: "cars", cruises: "tours", esims: "esim", insurance: "insurance"};
+      var key = builders[type] || "stays";
+      go.href = window.EW_BUILD[key]({dest: dest, from: q.get("from") || "", inDate: q.get("in") || "", outDate: q.get("out") || "", adults: "2", rooms: "1"});
+      go.setAttribute("target", "_blank"); go.setAttribute("rel", "sponsored noopener");
+      go.textContent = "Continue to partner";
+    }
+  }
+})();
+</script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-light.svg" alt="EverWard Tours logo">
+        <p>Explore a world of curated journeys, stay connected, and let us handle the details. Every trip is hand-built around a protected budget, verified partners, and human support that stays with you from first click to final boarding.</p>
+      </div>
+      <div>
+        <h4>Book</h4>
+        <ul>
+          <li><a href="results.html?type=stays">Stays</a></li>
+          <li><a href="results.html?type=flights">Flights</a></li>
+          <li><a href="results.html?type=cars">Cars</a></li>
+          <li><a href="results.html?type=tours">Tours &amp; Activities</a></li>
+          <li><a href="results.html?type=cruises">Cruises</a></li>
+          <li><a href="results.html?type=esims">eSIMs</a></li>
+          <li><a href="results.html?type=insurance">Travel Insurance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>EverWard</h4>
+        <ul>
+          <li><a href="sectors.html">Sectors</a></li>
+          <li><a href="discover.html">Discover</a></li>
+          <li><a href="guide.html">Destination Guides</a></li>
+          <li><a href="circle.html">EverWard Circle</a></li>
+          <li><a href="concierge.html">Concierge — 24/7</a></li>
+          <li><a href="aviation.html">Private Aviation</a></li>
+          <li><a href="fleet.html">Ground Fleet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="partners.html">Become a Partner</a></li>
+          <li><a href="extranet.html">Partner Extranet</a></li>
+          <li><a href="media.html">Media &amp; Press</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="glossary.html">Travel Glossary</a></li>
+          <li><a href="legal.html">Legal</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="sknb"><p class="sknb-title">The Solomon Kin Family of Brands</p><p class="sknb-sub">EverWard Tours is part of a family of companies — visit our sister brands.</p><div class="sknb-row"><a class="sknb-tile" href="https://www.solomonkinllc.com/" aria-label="Solomon Kin LLC"><span class="sknb-chip"><img src="https://www.solomonkinllc.com/assets/solomon-kin-seal.png" alt="Solomon Kin LLC logo" loading="lazy"></span><span class="sknb-name">Solomon Kin LLC</span></a><a class="sknb-tile" href="https://www.solomonkinrecords.com/" aria-label="Solomon Kin Records"><span class="sknb-chip"><span class="sknb-word" style="color:#14213d">Solomon Kin Records</span></span><span class="sknb-name">Solomon Kin Records</span></a><a class="sknb-tile" href="https://solomonkinconstruction.com/" aria-label="Solomon Kin Construction"><span class="sknb-chip"><img src="https://solomonkinconstruction.com/favicon.svg" alt="Solomon Kin Construction logo" loading="lazy"></span><span class="sknb-name">Solomon Kin Construction</span></a><a class="sknb-tile" href="https://harborlinkpartners.com/" aria-label="HarborLink Partners"><span class="sknb-chip"><img src="https://harborlinkpartners.com/HarborLinkPartners1.png" alt="HarborLink Partners logo" loading="lazy"></span><span class="sknb-name">HarborLink Partners</span></a><a class="sknb-tile" href="https://realaiid.com/" aria-label="REALAiiD"><span class="sknb-chip"><img src="https://realaiid.com/RealAiIDlogo.png" alt="REALAiiD logo" loading="lazy"></span><span class="sknb-name">REALAiiD</span></a><a class="sknb-tile" href="https://realaimachines.com/" aria-label="REALAi Machines"><span class="sknb-chip"><img src="https://realaimachines.com/AIM.png" alt="REALAi Machines logo" loading="lazy"></span><span class="sknb-name">REALAi Machines</span></a><a class="sknb-tile" href="https://realaiterravc.com/" aria-label="REALAi Terra"><span class="sknb-chip"><img src="https://realaiterravc.com/terra-mark.svg" alt="REALAi Terra logo" loading="lazy"></span><span class="sknb-name">REALAi Terra</span></a><a class="sknb-tile" href="https://aiipvb.com/" aria-label="AI-IPVB"><span class="sknb-chip"><img src="https://aiipvb.com/favicon.svg" alt="AI-IPVB logo" loading="lazy"></span><span class="sknb-name">AI-IPVB</span></a><a class="sknb-tile" href="http://castaistars.com/" aria-label="Cast AI Stars"><span class="sknb-chip"><img src="http://castaistars.com/castaistars.png" alt="Cast AI Stars logo" loading="lazy"></span><span class="sknb-name">Cast AI Stars</span></a><a class="sknb-tile" href="https://kinrealmpictures.com/" aria-label="KinRealm Pictures"><span class="sknb-chip"><img src="https://kinrealmpictures.com/assets/kinrealm-logo.svg" alt="KinRealm Pictures logo" loading="lazy"></span><span class="sknb-name">KinRealm Pictures</span></a><a class="sknb-tile" href="https://kinyellow.com/" aria-label="Kin Yellow"><span class="sknb-chip"><img src="https://kinyellow.com/favicon.svg" alt="Kin Yellow logo" loading="lazy"></span><span class="sknb-name">Kin Yellow</span></a><a class="sknb-tile" href="https://gcjcoffee.com/" aria-label="Global Citizen Joe"><span class="sknb-chip"><span class="sknb-word" style="color:#3e2723">Global Citizen Joe</span></span><span class="sknb-name">Global Citizen Joe</span></a><a class="sknb-tile" href="https://tbblusa.org/" aria-label="Thin Black &amp; Brown Lines USA"><span class="sknb-chip"><img src="https://tbblusa.org/tbblusalogo.png" alt="Thin Black &amp; Brown Lines USA logo" loading="lazy"></span><span class="sknb-name">Thin Black &amp; Brown Lines USA</span></a></div></div>
+  <div class="wrap footer-legal">
+    <p>© <span data-year>2027</span> EverWard Tours. Travel Well. Travel Protected.™ &nbsp;·&nbsp;
+    <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a></p>
+    <p>EverWard Tours is a travel curation and concierge platform. Bookings are completed with our verified travel partners (including Booking.com, Expedia, Viator and GetYourGuide) under those partners' terms; EverWard may earn a commission on partner bookings at no additional cost to you. Photography: Unsplash. EverWard Tours is listed in the Kin Yellow directory.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
